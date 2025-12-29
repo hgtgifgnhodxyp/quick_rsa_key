@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern CyberSuite | Key Generator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <div class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M12 16V12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M12 8H12.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>CyberSuite Gen</span>
+            </div>
+            <p class="subtitle">Secure RSA-OAEP 4096-bit Key Generation</p>
+        </header>
+
+        <main>
+            <div class="controls">
+                <button id="generateBtn" class="primary-btn">
+                    <span class="icon">⚡</span> Generate New Keys
+                </button>
+                <div id="status" class="status-indicator">Ready</div>
+            </div>
+
+            <div class="keys-display">
+                <div class="key-group">
+                    <div class="key-header">
+                        <label>Public Key</label>
+                        <button class="copy-btn" data-target="publicKey">Copy</button>
+                    </div>
+                    <textarea id="publicKey" readonly placeholder="Waiting for generation..."></textarea>
+                </div>
+
+                <div class="key-group">
+                    <div class="key-header">
+                        <label>Private Key</label>
+                        <button class="copy-btn" data-target="privateKey">Copy</button>
+                    </div>
+                    <div class="private-key-container">
+                        <textarea id="privateKey" readonly placeholder="Waiting for generation..."></textarea>
+                        <div class="blur-overlay" id="blurOverlay">
+                            <span>Click to Reveal</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="actions">
+                <button id="downloadBtn" class="secondary-btn" disabled>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    Download Keypair
+                </button>
+            </div>
+        </main>
+        
+        <footer>
+            <p>Generated keys remain strictly client-side. Nothing is sent to any server.</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
